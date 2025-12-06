@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kids Collection - Shop exclusive clothing online.">
+    <title>Kids Collection</title>
+
+    <link rel="stylesheet" href="kids.css">
+</head>
+<body>
+
+    <header>
+
+        <!-- ==== New Navigation Bar ==== -->
+        <nav class="navbar">
+            <a href="home.html">Home</a>
+            <a href="men.html">Men</a>
+            <a href="woman.html">Women</a>
+            <a href="kids.html">Kids</a>
+            <a href="login.html">Login</a>
+        </nav>
+
+        <button onclick="toggleTheme()">Dark / Light</button>
+    </header>
+
+    <h2>Kids New Collection</h2>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search for products..." onkeyup="searchProducts()">
+    </div>
+
+    <table>
+        <tr>
+            <td>
+                <img src="assest/imgs/hoodie_kids.webp" alt="Hoodie kids"><br>
+                <p>Hoodie kids</p> 
+                <p data-price="399">EGP 399</p>
+                <button onclick="addToCart(399)">Add to Cart</button>
+            </td>
+            <td>
+                <img src="assest/imgs/Kids Graphics Sweatshirt Cool.webp" alt="Sweatshirt"><br>
+                <p>Kids Graphics Sweatshirt Cool</p> 
+                <p data-price="399">EGP 399</p>
+                <button onclick="addToCart(399)">Add to Cart</button>
+            </td>
+            <td>
+                <img src="assest/imgs/ArtistBerry Kids Tee Green.webp" alt="Tee Green"><br>
+                <p>ArtistBerry Kids Tee Green</p> 
+                <p data-price="349">EGP 349</p>
+                <button onclick="addToCart(349)">Add to Cart</button>
+            </td>
+            <td>
+                <img src="assest/imgs/ArtistBerry Kids Tee Dark Green.webp" alt="Tee Dark Green"><br>
+                <p>ArtistBerry Kids Tee Dark Green</p> 
+                <p data-price="349">EGP 349</p>
+                <button onclick="addToCart(349)">Add to Cart</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="assest/imgs/Kids Basic Zipper.webp" alt="Zipper"><br>
+                <p>Kids Basic Zipper</p> 
+                <p data-price="499">EGP 499</p>
+                <button onclick="addToCart(499)">Add to Cart</button>
+            </td>
+            <td>
+                <img src="assest/imgs/Artist Future Kids Tee Simon.webp" alt="Tee Simon"><br>
+                <p>Artist Future Kids Tee Simon</p> 
+                <p data-price="349">EGP 349</p>
+                <button onclick="addToCart(349)">Add to Cart</button>
+            </td>
+            <td>
+                <img src="assest/imgs/The Chill Future Kids Tee Light Blue.webp" alt="Tee Light Blue"><br>
+                <p>The Chill Future Kids Tee Light Blue</p> 
+                <p data-price="349">EGP 349</p>
+                <button onclick="addToCart(349)">Add to Cart</button>
+            </td>
+            <td>
+                <img src="assest/imgs/Forgiveness kids Tee.webp" alt="Forgiveness Tee"><br>
+                <p>Forgiveness kids Tee</p> 
+                <p data-price="299">EGP 299</p>
+                <button onclick="addToCart(299)">Add to Cart</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="assest/imgs/Kids Graphics Sweatshirt Adventurer.webp" alt="Sweatshirt Adventurer"><br>
+                <p>Kids Graphics Sweatshirt Adventurer</p> 
+                <p data-price="399">EGP 399</p>
+                <button onclick="addToCart(399)">Add to Cart</button>
+            </td>
+            <td>
+                <img src="assest/imgs/Kids Polo Tee.webp" alt="Polo Tee"><br>
+                <p>Kids Polo Tee</p> 
+                <p data-price="399">EGP 399</p>
+                <button onclick="addToCart(399)">Add to Cart</button>
+            </td>
+            <td>
+                <img src="assest/imgs/Teddy Beard kids Tee.webp" alt="Teddy Beard"><br>
+                <p>Teddy Beard kids Tee</p> 
+                <p data-price="349">EGP 349</p>
+                <button onclick="addToCart(349)">Add to Cart</button>
+            </td>
+            <td>
+                <img src="assest/imgs/Kids Graphics Sweatshirt Artist.webp" alt="Sweatshirt Artist"><br>
+                <p>Kids Graphics Sweatshirt Artist</p> 
+                <p data-price="399">EGP 399</p>
+                <button onclick="addToCart(399)">Add to Cart</button>
+            </td>
+        </tr>
+    </table>
+
+    <div id="totalBox">
+        <h3>Items Count: <span id="totalCount">0</span></h3>
+        <h3>Total Price: <span id="totalPrice">0</span> EGP</h3>
+    </div>
+
+    <script src="kids.js"></script>
+</body>
+</html>

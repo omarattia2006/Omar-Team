@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omar Shopping</title>
+
+<link rel="stylesheet" href="issa.css">
+
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+            <a href="home.html">Home</a>
+            <a href="man.html">Men</a>
+            <a href="woman.html">Women</a>
+            <a href="kids.html">Kids</a>
+            <a href="login.html">Login</a>
+    </nav>
+    <div class="cart-info">
+        <!-- Cart: <span id="cartCounter">0</span> -->
+    </div>
+    <button onclick="toggleTheme()">Dark / Light</button>
+</header>
+
+<h2>قائمة المنتجات</h2>
+
+<!-- SEARCH -->
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="ابحث عن منتج..." onkeyup="searchProducts()">
+</div>
+
+<!-- PRODUCTS TABLE -->
+<table>
+    <!-- ROW 1 -->
+    <tr>
+        <td>
+            <img src="assest/imgs/cUsersCompu StarDownloadsphoto_6023658802366236353_y.jpg.jpg" width="100%" height="100%"><br>
+            <p>Regular Fit Crew Neck Short Sleeve T-Shirt</p>
+            <p data-price="1499">EGP 1499</p>
+            <button onclick="addToCart(1499)">Add to Cart</button>
+        </td>
+
+        <td>
+            <img src="assest/imgs/cUsersCompu StarDownloadsphoto_6023658802366236354_y.jpg.jpg" width="100%" height="100%"><br>
+            <p>Shirt Collar Basic Snap Pocket Bomber Jacket</p>
+            <p data-price="599">EGP 599</p>
+            <button onclick="addToCart(599)">Add to Cart</button>
+        </td>
+
+        <td>
+            <img src="assest/imgs/cUsersCompu StarDownloadsphoto_6023658802366236355_y.jpg.jpg" width="100%" height="100%"><br>
+            <p>Regular Fit Viscose Short Sleeve Shirt</p>
+            <p data-price="1289">EGP 1289</p>
+            <button onclick="addToCart(1289)">Add to Cart</button>
+        </td>
+
+        <td>
+            <img src="assest/imgs/photo_6023658802366236365_y.jpg" width="100%" height="100%"><br>
+            <p>Regular Fit Viscose Short Sleeve Shirt</p>
+            <p data-price="1289">EGP 2564</p>
+            <button onclick="addToCart(2564)">Add to Cart</button>
+        </td>
+    </tr>
+
+    <!-- ROW 2 -->
+    <tr>
+        <td>
+            <img src="assest/imgs/CUsersCompu StarDownloads.jpg" width="100%" height="100%"><br>
+            <p>Paperbag Gabardine Pocketed Standard Leg Trousers</p>
+            <p data-price="1499">EGP 2777</p>
+            <button onclick="addToCart(2777)">Add to Cart</button>
+        </td>
+
+        <td>
+            <img src="assest/imgs/CUsersCompu StarDownloads (2).jpg" width="100%" height="100%"><br>
+            <p>Relax Fit Hooded Zipper Waterproof Jacket</p>
+            <p data-price="1499">EGP 3124</p>
+            <button onclick="addToCart(3124)">Add to Cart</button>
+        </td>
+
+        <td>
+            <img src="assest/imgs/photo_6023658802366236365_y.jpg" width="100%" height="100%"><br>
+            <p>Wide Leg Elastic Waist Straight Leg Midi Trousers</p>
+            <p data-price="1499">EGP 1000</p>
+            <button onclick="addToCart(1000)">Add to Cart</button>
+        </td>
+
+        <td>
+            <img src="assest/imgs/photo_6023658802366236367_y.jpg" width="100%" height="100%"><br>
+            <p>Relax Fit Shawl Collar Crinkle Fabric Long Kimono</p>
+            <p data-price="1499">EGP 1900</p>
+            <button onclick="addToCart(1900)">Add to Cart</button>
+        </td>
+    </tr>
+
+    <!-- ROW 3 -->
+    <tr>
+        <td>
+            <img src="assest/imgs/photo_6023658802366236368_y.jpg" width="100%" height="100%"><br>
+            <p>Printed Maxi Skirt</p>
+            <p data-price="1499">EGP 1100</p>
+            <button onclick="addToCart(1100)">Add to Cart</button>
+        </td>
+
+        <td>
+            <img src="assest/imgs/photo_6023658802366236369_y.jpg" width="100%" height="100%"><br>
+            <p>Oversize Fit Shirt Collar Poplin Long Sleeve Shirt</p>
+            <p data-price="1499">EGP 999</p>
+            <button onclick="addToCart(999)">Add to Cart</button>
+        </td>
+
+        <td>
+            <img src="assest/imgs/photo_6023658802366236370_y.jpg" width="100%" height="100%"><br>
+            <p>Relax Fit Shirt Collar Pocketed Basic Maxi Dress</p>
+            <p data-price="1499">EGP 3212</p>
+            <button onclick="addToCart(3212)">Add to Cart</button>
+        </td>
+
+        <td>
+            <img src="assest/imgs/photo_6023658802366236371_y.jpg" width="200"><br>
+            <p>Wrap Neck Patterned Half Sleeve Mini Dress</p>
+            <p data-price="1499">EGP 2316</p>
+            <button onclick="addToCart(2316)">Add to Cart</button>
+        </td>
+    </tr>
+</table>
+
+<!-- TOTAL -->
+<div id="totalBox">
+    <h3>عدد المنتجات: <span id="totalCount">0</span></h3>
+    <h3>الإجمالي: <span id="totalPrice">0</span> جنيه</h3>
+</div>
+
+<script src="issa.js"></script>
+</body>
+</html>

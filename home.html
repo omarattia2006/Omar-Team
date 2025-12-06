@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Omar’s Team </title>
+  <link rel="stylesheet" href="homesty.css" />
+</head>
+<body>
+  <!-- nav -->
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#home">Omar’s Team</a>
+
+      <!-- زر Dark Mode -->
+      <button class="dark-mode-toggle" id="darkModeToggle" aria-label="تبديل الوضع الليلي">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+      </button>
+
+
+      <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="man.html">Men</a></li>
+          <li><a href="woman.html">Woman</a></li>
+          <li><a href="kids.html">Kids</a></li>
+          <li><a href="login.html"><button id="loginBtn" class="login-btn">Login</button></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!--Home-->
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h1>أهلاً بيك في Omar’s Team</h1>
+        <p>أحدث الموديلات للرجالة، الستات، والأطفال — جودة وسعر مناسب.</p>
+        <a class="cta" href="#home">تسوق الآن</a>
+      </div>
+    </section>
+
+    <!--Men-->
+    <section id="men" class="products container">
+      <a href="man.html" style="text-decoration: none;"><h2>Men</h2></a>
+      <div class="grid">
+        <article class="card">
+          <img src="assest/imgs/WhatsApp Image 2025-10-18 at 13.44.08_96f8da86.jpg" alt="Men T-Shirt">
+          <h3>Classic Outfit</h3>
+          <p class="price">EGP 2499</p>
+          <button class="buy">Add to cart</button>
+        </article>
+        <article class="card">
+          <img src="assest/imgs/WhatsApp Image 2025-10-18 at 12.26.23_0e24f103.jpg" alt="Men Jacket">
+          <h3>Casual Jacket</h3>
+          <p class="price">EGP 2499</p>
+          <button class="buy">Add to cart</button>
+        </article>
+      </div>
+    </section>
+
+    <!--Woman-->
+    <section id="woman" class="products container">
+      <h2>Woman</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="assest/imgs/photo_6023658802366236370_y.jpg" alt="Woman Dress">
+          <h3>Printed Maxi Skirt</h3>
+          <p class="price">EGP 1499</p>
+          <button class="buy">Add to cart</button>
+        </article>
+        <article class="card">
+          <img src="assest/imgs/photo_6023658802366236371_y.jpg" alt="Woman Top">
+          <h3>Oversize Fit Shirt Collar Poplin Long Sleeve Shirt</h3>
+          <p class="price">EGP 1499</p>
+          <button class="buy">Add to cart</button>
+        </article>
+      </div>
+    </section>
+
+    <!--Kids-->
+    <section id="kids" class="products container">
+      <h2>Kids</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="assest/imgs/Forgiveness kids Tee.webp" alt="Kids Shirt">
+          <h3>Kids Shirt</h3>
+          <p class="price">EGP 99</p>
+          <button class="buy">Add to cart</button>
+        </article>
+        <article class="card">
+          <img src="assest/imgs/Kids Graphics Sweatshirt Adventurer.webp" alt="Kids Shorts">
+          <h3>Kids Graphics Sweatshirt Cool</h3>
+          <p class="price">EGP 109</p>
+          <button class="buy">Add to cart</button>
+        </article>
+      </div>
+    </section>
+  </main>
+  
+  <video controls class="center">
+        <source src="assest/video/32862523-preview.mp4" type="video/mp4" />
+  </video
+  
+
+  
+    <!-- Footer -->
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> كل الحقوق محفوظةفي- Omar’s Team</p>
+  </footer>
+
+  <script src="home.js"></script>
+
+</body>
+</html>

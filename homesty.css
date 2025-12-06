@@ -1,0 +1,382 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #fafafa;
+  color: #222;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* ------------------------------
+   الهيدر + النافبار
+------------------------------ */
+.site-header {
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.site-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.brand {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1e90ff;
+  text-decoration: none;
+}
+
+/* زر القائمة للموبايل */
+.nav-toggle {
+  font-size: 25px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: none; 
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+}
+
+.login-btn {
+  background: #1e90ff;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ------------------------------
+   الـ Hero
+------------------------------ */
+.hero {
+  background: linear-gradient(to right, #1e90ff, #4da6ff);
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+  border-radius: 0 0 20px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.cta {
+  background: #fff;
+  color: #1e90ff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* ------------------------------
+   المنتجات
+------------------------------ */
+.products {
+  margin: 50px auto;
+}
+
+.products h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #1e90ff;
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  padding: 15px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.price {
+  color: #1e90ff;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.buy {
+  background: #1e90ff;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+video {
+  
+   width: 80%;
+   margin-top: 40px;
+   border-radius: 10px;
+     
+}
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ------------------------------
+   الفوتر
+------------------------------ */
+.site-footer {
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+  color: #444;
+}
+
+/* ------------------------------
+   تصميم الموبايل
+------------------------------ */
+@media (max-width: 768px) {
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    display: none;
+    background: #fff;
+    padding: 15px 0;
+    margin-top: 10px;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+}
+
+
+
+
+
+
+
+
+/* ------------------------------
+   وضع Dark Mode
+------------------------------ */ 
+/* إضافة في بداية الملف أو في نهايته */
+
+/* زر Dark Mode */
+.dark-mode-toggle {
+  background: transparent;
+  border: 2px solid #333;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 15px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.dark-mode-toggle i {
+  font-size: 18px;
+  transition: all 0.3s ease;
+  position: absolute;
+}
+
+.dark-mode-toggle .fa-moon {
+  color: #333;
+}
+
+.dark-mode-toggle .fa-sun {
+  color: #f39c12;
+  opacity: 0;
+  transform: rotate(90deg);
+}
+
+/* حالة الوضع الليلي */
+body.dark-mode .dark-mode-toggle {
+  border-color: #f39c12;
+  background-color: rgba(243, 156, 18, 0.1);
+}
+
+body.dark-mode .dark-mode-toggle .fa-moon {
+  opacity: 0;
+  transform: rotate(-90deg);
+}
+
+body.dark-mode .dark-mode-toggle .fa-sun {
+  opacity: 1;
+  transform: rotate(0);
+}
+
+/* تنسيقات الوضع الليلي */
+body.dark-mode {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+body.dark-mode .site-header {
+  background-color: #1a1a1a;
+  border-bottom: 1px solid #333;
+}
+
+body.dark-mode .brand {
+  color: #f0f0f0;
+}
+
+body.dark-mode .main-nav a {
+  color: #f0f0f0;
+}
+
+body.dark-mode .main-nav a:hover {
+  color: #f39c12;
+}
+
+body.dark-mode .hero {
+  background: linear-gradient(to right, #2c3e50, #1a1a1a);
+}
+
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  color: #f0f0f0;
+}
+
+body.dark-mode .card h3 {
+  color: #f0f0f0;
+}
+
+body.dark-mode .price {
+  color: #f39c12;
+}
+
+body.dark-mode .buy {
+  background-color: #f39c12;
+  color: #121212;
+}
+
+body.dark-mode .buy:hover {
+  background-color: #e67e22;
+}
+
+body.dark-mode .site-footer {
+  background-color: #1a1a1a;
+  border-top: 1px solid #333;
+  color: #aaa;
+}
+
+body.dark-mode video {
+  border: 2px solid #333;
+}
+
+/* تنسيقات شريط التنقل لإضافة الزر */
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* تكوين عناصر شريط التنقل */
+.site-header .brand {
+  margin-right: auto;
+}
+
+.site-header .dark-mode-toggle {
+  order: 2;
+  margin-left: 15px;
+}
+
+.site-header .nav-toggle {
+  order: 3;
+}
+
+.site-header .main-nav {
+  order: 4;
+}
+
+/* استجابة للشاشات الصغيرة */
+@media (max-width: 768px) {
+  .site-header .container {
+    flex-wrap: wrap;
+  }
+  
+  .dark-mode-toggle {
+    position: absolute;
+    right: 70px;
+    top: 15px;
+    width: 35px;
+    height: 35px;
+  }
+  
+  .nav-toggle {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+  }
+}

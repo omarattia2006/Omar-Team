@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omar Shopping - Men</title>
+<link rel="stylesheet" href="mensty.css">
+
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+            <a href="home.html">Home</a>
+            <a href="man.html">Men</a>
+            <a href="woman.html">Women</a>
+            <a href="kids.html">Kids</a>
+            <a href="login.html">Login</a>
+    </nav>
+    <div class="cart-info">
+        Cart: <span id="cart-count">0</span>
+    </div>
+    <button onclick="toggleTheme()">Dark / Light</button>
+</header>
+
+<h2>قسم الرجال - Men's Collection</h2>
+
+<!-- SEARCH -->
+
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="ابحث عن منتج..." onkeyup="searchProducts()">
+</div>
+
+<!-- PRODUCTS TABLE -->
+
+<table>
+    <!-- ROW 1: Business Suits & Shirts -->
+    <tr>
+        <td>
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400" alt="Business Suit">
+            <h3>Business Suit</h3>
+            <p><strong>price: 2999 EGP</strong></p>
+            <button>Buy now</button>
+        </td>
+
+```
+    <td>
+        <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=400" alt="Business Suit">
+        <h3>Business Suit</h3>
+        <p><strong>price: 2999 EGP</strong></p>
+        <button>Buy now</button>
+    </td>
+
+    <td>
+        <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400" alt="Casual Shirt">
+        <h3>Casual Shirt</h3>
+        <p><strong>price: 649 EGP</strong></p>
+        <button>Buy now</button>
+    </td>
+
+    <td>
+        <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400" alt="Casual Shirt">
+        <h3>Casual Shirt</h3>
+        <p><strong>price: 649 EGP</strong></p>
+        <button>Buy now</button>
+    </td>
+</tr>
+
+<!-- ROW 2: Football Jerseys -->
+<tr>
+    <td>
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=400" alt="Football Jersey">
+        <h3>Football Jersey</h3>
+        <p><strong>price: 349 EGP</strong></p>
+        <button>Buy now</button>
+    </td>
+
+    <td>
+        <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=400" alt="Football Jersey">
+        <h3>Football Jersey</h3>
+        <p><strong>price: 349 EGP</strong></p>
+        <button>Buy now</button>
+    </td>
+
+    <td>
+        <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=400" alt="Football Jersey">
+        <h3>Football Jersey</h3>
+        <p><strong>price: 349 EGP</strong></p>
+        <button>Buy now</button>
+    </td>
+
+    <td>
+        <img src="https://images.unsplash.com/photo-1614632537423-1e6c2e7e0aab?w=400" alt="Football Jersey">
+        <h3>Football Jersey</h3>
+        <p><strong>price: 349 EGP</strong></p>
+        <button>Buy now</button>
+    </td>
+</tr>
+
+<!-- ROW 3: Classic Outfits -->
+<tr>
+    <td>
+        <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=400" alt="Classic Outfit">
+        <h3>Classic Outfit</h3>
+        <p><strong>price: 2499 EGP</strong></p>
+        <button>Buy now</button>
+    </td>
+
+    <td>
+        <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=400" alt="Classic Outfit">
+        <h3>Classic Outfit</h3>
+        <p><strong>price: 1999 EGP</strong></p>
+        <button>Buy now</button>
+    </td>
+
+    <td>
+        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400" alt="Classic Outfit">
+        <h3>Classic Outfit</h3>
+        <p><strong>price: 2499 EGP</strong></p>
+        <button>Buy now</button>
+    </td>
+
+    <td>
+        <img src="https://images.unsplash.com/photo-1488161628813-04466f872be2?w=400" alt="Classic Outfit">
+        <h3>Classic Outfit</h3>
+        <p><strong>price: 2499 EGP</strong></p>
+        <button>Buy now</button>
+    </td>
+</tr>
+```
+
+</table>
+
+<!-- TOTAL -->
+
+<div id="totalBox">
+    <h3>عدد المنتجات: <span id="totalCount">0</span></h3>
+    <h3>الإجمالي: <span id="totalPrice">0</span> جنيه</h3>
+</div>
+
+<script src="men.js"></script>
+
+</body>
+</html>
